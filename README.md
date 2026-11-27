@@ -4,7 +4,7 @@
 
 **A lightweight, highly portable Discord utility designed for global timezones, automated reminders, and server tracking.**
 
-[🌐 Live Website](https://clock-bot.netlify.app/) • [🤖 Invite Bot](https://discord.com/oauth2/authorize?client_id=1463741597043789887) • [💬 Support Server](https://top.gg/discord/servers/904636741903486976) • [⭐ Leave a Review](https://top.gg/bot/1463741597043789887)
+[🌐 Website](https://clock-bot.netlify.app/) • [🤖 Invite Bot](https://discord.com/oauth2/authorize?client_id=1463741597043789887) • [💬 Support Server](https://top.gg/discord/servers/904636741903486976) • [⭐ Leave a Review](https://top.gg/bot/1463741597043789887)
 
 </div>
 
